@@ -1,0 +1,6 @@
+name = "MacroHygiene"
+version = "0.1.0"
+defaultTargets = ["MacroHygiene"]
+
+[[lean_lib]]
+name = "MacroHygiene"
